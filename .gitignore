@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+*.log
+.env*
+.npmrc
+*.sqlite*
+*.bak
+*.pdf
+*.bib
+*.ris
+*.xpi
+*.pem
+*.key
+*.local.*
+coverage/
+private/
